@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Student ID Card</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="flip-card">
+
+<div class="flip-inner">
+
+<!-- Front Side -->
+
+<div class="card front">
+
+<div class="top">
+
+<img src="logo.png" class="logo">
+
+<h1>STUDENT ID CARD</h1>
+
+</div>
+
+<div class="photo">
+
+<img src="photo.jpg" alt="Photo">
+
+</div>
+
+<div class="info">
+
+<div class="row">
+<i class="fa-solid fa-user"></i>
+<span>Name :</span>
+<p>Rachayya Dabimath</p>
+</div>
+
+<div class="row">
+<i class="fa-solid fa-id-card"></i>
+<span>ID :</span>
+<p>ST2026001</p>
+</div>
+
+<div class="row">
+<i class="fa-solid fa-graduation-cap"></i>
+<span>Course :</span>
+<p>B.Sc Computer Science</p>
+</div>
+
+<div class="row">
+<i class="fa-solid fa-building-columns"></i>
+<span>College :</span>
+<p>ABC College</p>
+</div>
+
+<div class="row">
+<i class="fa-solid fa-phone"></i>
+<span>Phone :</span>
+<p>9876543210</p>
+</div>
+
+</div>
+
+</div>
+
+<!-- Back Side -->
+
+<div class="card back">
+
+<h2>STUDENT DETAILS</h2>
+
+<br>
+
+<p><b>Address:</b><br>
+Hubballi, Karnataka
+</p>
+
+<br>
+
+<p><b>Email:</b><br>
+example@gmail.com
+</p>
+
+<br>
+
+<p><b>Blood Group:</b> O+</p>
+
+<br>
+
+<img src="qr.png" width="140">
+
+<br><br>
+
+<h3>VALID STUDENT ID</h3>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

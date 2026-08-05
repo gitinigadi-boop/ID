@@ -1,0 +1,170 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:linear-gradient(135deg,#4b0082,#6a5acd,#00bfff);
+}
+
+.card{
+    width:340px;
+    background:#fff;
+    border-radius:20px;
+    padding:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.top{
+    text-align:center;
+}
+
+.logo{
+    width:70px;
+    height:70px;
+    object-fit:cover;
+    border-radius:50%;
+}
+
+.top h1{
+    color:#4b0082;
+    margin-top:10px;
+    font-size:28px;
+}
+
+.photo{
+    text-align:center;
+    margin:20px 0;
+}
+
+.photo img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #4b0082;
+}
+
+.info{
+    margin-top:15px;
+}
+
+.row{
+    display:flex;
+    align-items:center;
+    padding:10px 0;
+    border-bottom:1px solid #ddd;
+}
+
+.row i{
+    color:#4b0082;
+    width:30px;
+    font-size:20px;
+}
+
+.row span{
+    font-weight:bold;
+    width:90px;
+}
+
+.row p{
+    color:#333;
+    font-size:15px;
+}
+
+.barcode{
+    text-align:center;
+    margin-top:20px;
+}
+
+.barcode img{
+    width:170px;
+}
+
+.barcode h3{
+    color:#4b0082;
+    margin-top:10px;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    transition:.4s;
+}
+/* ===== Premium Glass Effect ===== */
+
+.card{
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(15px);
+}
+
+.card::before{
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: linear-gradient(45deg,#00e5ff,#7c4dff,#ff4081);
+    top: -220px;
+    left: -220px;
+    border-radius: 50%;
+    opacity: 0.12;
+    animation: rotateBG 12s linear infinite;
+}
+
+@keyframes rotateBG{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+/* Floating Photo */
+
+.photo img{
+    animation: floatPhoto 3s ease-in-out infinite;
+}
+
+@keyframes floatPhoto{
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-10px);
+    }
+    100%{
+        transform: translateY(0px);
+    }
+}
+
+/* Glow Border */
+
+.photo img:hover{
+    box-shadow:0 0 25px #00e5ff;
+    transition:.4s;
+}
+
+/* Animated Heading */
+
+.top h1{
+    animation: glowText 2s infinite;
+}
+
+@keyframes glowText{
+    0%{
+        text-shadow:0 0 5px #7c4dff;
+    }
+    50%{
+        text-shadow:0 0 20px #00e5ff;
+    }
+    100%{
+        text-shadow:0 0 5px #7c4dff;
+    }
+}
